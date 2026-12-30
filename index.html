@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sumathi Krishnamoorthi | Digital Marketing, SEO &amp; Social Media Portfolio</title>
+<meta name="description" content="Portfolio of Sumathi Krishnamoorthi, a Computer Science graduate in Tamil Nadu seeking internships in digital marketing, SEO, social media and content.">
+<meta property="og:title" content="Sumathi Krishnamoorthi | Digital Marketing Portfolio">
+<meta property="og:description" content="SEO, social media strategy and content creation projects.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232b2926'/%3E%3Ctext x='32' y='42' font-family='Georgia' font-size='28' text-anchor='middle' fill='%23faf7f0'%3ESK%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ivory:#faf8f2;--ink:#2b2926;--soft:#5f5a53;--beige:#eee7da;--brown:#7a5c43;--line:#ddd4c5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:400 16px/1.65 Manrope,system-ui,sans-serif;background:var(--ivory);color:var(--ink)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.15}
+h1{font-size:clamp(2.5rem,6vw,4.6rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.8rem,3.5vw,2.5rem);margin-bottom:24px}
+h3{font-size:1.3rem;margin-bottom:10px}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--brown);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin:auto}
+section{padding:64px 0;border-top:1px solid var(--line)}
+header{position:sticky;top:0;z-index:5;background:var(--ivory);border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;min-height:68px}
+.logo{font:500 1.2rem Fraunces,Georgia,serif;text-decoration:none}
+.links{display:flex;gap:28px;list-style:none}
+.links a{text-decoration:none;font-weight:500;font-size:.92rem;padding:6px 0;border-bottom:2px solid transparent}
+.links a:hover,.links a.active{border-color:var(--brown)}
+#menu{display:none;background:none;border:1px solid var(--line);border-radius:6px;padding:8px 14px;font:500 .9rem Manrope,sans-serif;color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center;padding:72px 0}
+.hero p{color:var(--soft);max-width:54ch;margin:22px 0 28px;font-size:1.08rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{overflow-wrap:anywhere;display:inline-block;padding:12px 22px;border:1px solid var(--ink);border-radius:999px;text-decoration:none;font-weight:700;font-size:.9rem;transition:.25s}
+.btn.solid{background:var(--ink);color:var(--ivory)}
+.btn:hover{background:var(--brown);border-color:var(--brown);color:#fff;transform:translateY(-2px)}
+.serp{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 24px 50px -30px #7a5c4366}
+.query{border:1px solid var(--line);border-radius:999px;padding:10px 18px;margin-bottom:22px;font-size:.92rem;min-height:48px}
+.query span{border-right:2px solid var(--brown);padding-right:2px}
+.serp small{color:var(--soft)}
+.serp strong{display:block;font:500 1.35rem/1.3 Fraunces,Georgia,serif;color:var(--brown);margin:6px 0}
+.serp p{font-size:.92rem;margin:0}
+.two{display:grid;grid-template-columns:1fr 1.5fr;gap:40px}
+.two p{margin-bottom:14px;color:var(--soft)}
+.edu{border-left:3px solid var(--brown);padding-left:16px;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.skill{background:var(--beige);border-radius:14px;padding:22px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;list-style:none}
+.tags li{background:var(--ivory);border-radius:999px;padding:4px 12px;font-size:.82rem}
+.project{display:grid;grid-template-columns:1fr 1.25fr;gap:36px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;margin-bottom:22px;transition:border-color .25s,box-shadow .25s}
+.project:hover{border-color:var(--brown);box-shadow:0 24px 44px -32px #2b292688}
+.shot{min-height:260px;border-radius:12px;background:var(--beige);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;text-align:center;padding:24px}
+.shot img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+.shot b{font:400 2rem Fraunces,Georgia,serif;color:var(--brown)}
+.shot small{color:var(--soft)}
+.project p{color:var(--soft)}
+.project ul{margin:14px 0 14px 18px;font-size:.92rem}
+.project .tags{margin:0 0 20px}
+.project .tags li{background:var(--beige)}
+.note{color:var(--soft);font-size:.9rem;margin:-12px 0 24px}
+.certs{list-style:none}
+.certs li{padding:13px 0;border-bottom:1px solid var(--line);font-weight:500}
+.explore{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.explore div{background:var(--ivory);padding:26px;transition:background .25s,color .25s}
+.explore div:hover{background:var(--ink);color:var(--ivory)}
+.explore h3{margin-bottom:6px}
+.explore p{font-size:.9rem;opacity:.8}
+#contact{background:var(--ink);color:var(--ivory)}
+#contact h2{max-width:18ch;font-size:clamp(2rem,5vw,3.4rem)}
+#contact p{max-width:52ch;margin-bottom:28px;color:#d8d1c4}
+#contact .btn{border-color:var(--ivory)}
+#contact .solid{background:var(--ivory);color:var(--ink)}
+#contact .btn:hover{background:var(--brown);border-color:var(--brown);color:#fff}
+footer{padding:20px 0;font-size:.85rem;color:var(--soft)}
+@media(max-width:900px){.hero,.two,.project{grid-template-columns:1fr}.grid,.explore{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){
+#menu{display:block}
+.links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:8px;padding:18px 20px;background:var(--ivory);border-bottom:1px solid var(--line)}
+.links.open{display:flex}
+section,.hero{padding:48px 0}
+}
+@media(max-width:520px){.grid,.explore{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<nav class="wrap" aria-label="Main">
+  <a class="logo" href="#home">Sumathi Krishnamoorthi</a>
+  <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <ul class="links" id="links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#learning">Learning</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+</header>
+
+<main id="home">
+<div class="wrap hero">
+  <div>
+    <h1>Turning Ideas Into Digital Experiences.</h1>
+    <p>Hi, I’m Sumathi. A Computer Science graduate exploring the creative side of digital marketing through SEO, social media strategy, content creation and audience research.</p>
+    <div class="btns">
+      <a class="btn solid" href="#projects">Explore My Work</a>
+      <a class="btn" href="#contact">Let’s Connect</a>
+    </div>
+  </div>
+  <aside class="serp" aria-label="Profile shown as a search result">
+    <div class="query"><span id="typed">digital marketing intern Tamil Nadu</span></div>
+    <small>Tamil Nadu, India</small>
+    <strong>Sumathi Krishnamoorthi, Digital Marketing Enthusiast</strong>
+    <p>SEO, social media strategy and content creation. B.E. Computer Science and Engineering, 2025. Open to internships.</p>
+  </aside>
+</div>
+
+<section id="about">
+<div class="wrap two">
+  <h2>Analytical by training, creative by choice.</h2>
+  <div>
+    <p>I’m a Computer Science and Engineering graduate building a career in digital marketing. I’m drawn to SEO, social media and branding, and to the question behind all three: why does an audience notice, trust and respond to something?</p>
+    <p>I enjoy analysing digital platforms, understanding how content performs and developing ideas that help brands improve their online presence. My goal is to pair clear observation with creative communication.</p>
+    <p>I’m looking for Digital Marketing, Social Media, SEO and Content Marketing internship opportunities.</p>
+    <div class="edu"><strong>B.E. Computer Science and Engineering</strong><br>Arunai Engineering College, 2025. CGPA 8.42</div>
+  </div>
+</div>
+</section>
+
+<section id="skills">
+<div class="wrap">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="skill"><h3>SEO</h3><ul class="tags"><li>On-page SEO</li><li>Keyword Research</li><li>Meta Tags</li><li>Website SEO Audit</li><li>Internal Linking</li><li>Image Alt Text</li></ul></div>
+    <div class="skill"><h3>Social Media</h3><ul class="tags"><li>Instagram</li><li>Facebook</li><li>Content Planning</li><li>Competitor Analysis</li><li>Engagement Analysis</li><li>Content Strategy</li></ul></div>
+    <div class="skill"><h3>Creative</h3><ul class="tags"><li>Canva</li><li>Caption Writing</li><li>Content Ideas</li><li>Social Media Creatives</li><li>Branding Fundamentals</li></ul></div>
+    <div class="skill"><h3>Analytics</h3><ul class="tags"><li>Microsoft Excel</li><li>Performance Tracking</li><li>Data Interpretation</li><li>Google Analytics Fundamentals</li></ul></div>
+  </div>
+</div>
+</section>
+
+<section id="projects">
+<div class="wrap">
+  <h2>Featured projects</h2>
+  <p class="note">Independent learning projects, not commissioned client work.</p>
+
+  <article class="project">
+    <!-- Replace the contents of .shot with: <img src="images/nykaa.jpg" alt="Describe your screenshot"> -->
+    <div class="shot"><b>SEO Audit</b><small>Project image coming soon</small></div>
+    <div>
+      <h3>Nykaa Website SEO Audit</h3>
+      <p>An independent SEO audit project analysing Nykaa’s website through on-page SEO elements, including title tags, meta descriptions, H1 headings, image alt attributes, internal linking and website performance indicators.</p>
+      <ul><li>Reviewed page title and meta description.</li><li>Examined heading structure.</li><li>Analysed image alt text.</li><li>Reviewed internal linking.</li><li>Examined Core Web Vitals and website loading performance.</li></ul>
+      <ul class="tags" aria-label="Focus areas"><li>On-page SEO</li><li>Meta Tags</li><li>Core Web Vitals</li></ul>
+      <a class="btn" data-link="nykaa" href="https://github.com/Sumathi37" target="_blank" rel="noopener">View SEO audit</a>
+    </div>
+  </article>
+
+  <article class="project">
+    <div class="shot"><b>Competitor Analysis</b><small>Project image coming soon</small></div>
+    <div>
+      <h3>Chennai Café Social Media Competitor Analysis</h3>
+      <p>An independent social media competitor analysis comparing The Entrance Cafe and The Brew Room in Chennai.</p>
+      <ul><li>Analysed public Instagram posts and Reels.</li><li>Compared engagement patterns.</li><li>Studied content formats and collaborations.</li><li>Identified content opportunities.</li><li>Developed content pillars and recommendations to improve weekday visits.</li></ul>
+      <ul class="tags" aria-label="Focus areas"><li>Instagram</li><li>Engagement Analysis</li><li>Content Strategy</li></ul>
+      <a class="btn" data-link="cafe" href="https://github.com/Sumathi37" target="_blank" rel="noopener">View competitor analysis</a>
+    </div>
+  </article>
+</div>
+</section>
+
+<section id="learning">
+<div class="wrap two">
+  <h2>Certifications and learning</h2>
+  <ul class="certs">
+    <li>SEO Beginner-Level Learning</li>
+    <li>Meta Ads Beginner Course</li>
+    <li>Professional Data Analytics Training, PySpiders</li>
+    <li>Accenture Data Analytics and Visualization Job Simulation</li>
+    <li>Infosys Data Analytics Training</li>
+  </ul>
+</div>
+</section>
+
+<section id="exploring">
+<div class="wrap">
+  <h2>What I’m exploring</h2>
+  <div class="explore">
+    <div><h3>Search Engine Optimization</h3><p>How pages get found, read and understood.</p></div>
+    <div><h3>Social Media Marketing</h3><p>Which formats suit which audience and goal.</p></div>
+    <div><h3>Content Creation</h3><p>Turning an idea into a post worth saving.</p></div>
+    <div><h3>Brand Storytelling</h3><p>Giving a brand a consistent, human voice.</p></div>
+    <div><h3>Digital Advertising</h3><p>Matching a message to the right people.</p></div>
+    <div><h3>Audience Engagement</h3><p>What makes people comment, share and return.</p></div>
+  </div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap">
+  <h2>Have an opportunity or an interesting project?</h2>
+  <p>I’m open to internship opportunities and collaborations in digital marketing, SEO and social media.</p>
+  <div class="btns">
+    <a class="btn solid" id="email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sumathikrishnamoorthi13@gmail.com&amp;su=Opportunity%20for%20Sumathi" target="_blank" rel="noopener">Email me</a>
+    <a class="btn" data-mail href="mailto:sumathikrishnamoorthi13@gmail.com">sumathikrishnamoorthi13@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/sumathi-krishnamoorthi/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/Sumathi37" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">© <span id="year">2026</span> Sumathi Krishnamoorthi. Tamil Nadu, India.</div></footer>
+
+<script>
+// EDIT THESE THREE VALUES
+const CONFIG = {
+  email: "sumathikrishnamoorthi13@gmail.com",
+  nykaa: "https://github.com/Sumathi37",  // your Nykaa audit repository URL
+  cafe:  "https://github.com/Sumathi37"   // your café analysis repository URL
+};
+
+document.getElementById("email").href = `https://mail.google.com/mail/?view=cm&fs=1&to=${CONFIG.email}&su=Opportunity%20for%20Sumathi`;
+
+// Clicking the address copies it
+const addr = document.querySelector("[data-mail]");
+addr.onclick = e => {
+  if (!navigator.clipboard) return; // falls back to the mailto link
+  e.preventDefault();
+  navigator.clipboard.writeText(CONFIG.email).then(
+    () => { addr.textContent = "Email address copied"; setTimeout(() => addr.textContent = CONFIG.email, 2000); },
+    () => { location.href = addr.href; });
+};
+document.querySelectorAll("[data-link]").forEach(a => a.href = CONFIG[a.dataset.link]);
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// Mobile menu
+const menu = document.getElementById("menu"), links = document.getElementById("links");
+const setMenu = open => { links.classList.toggle("open", open); menu.setAttribute("aria-expanded", open); };
+menu.onclick = () => setMenu(!links.classList.contains("open"));
+links.onclick = e => { if (e.target.tagName === "A") setMenu(false); };
+addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+
+// Highlight the current section in the navigation
+const spy = new IntersectionObserver(entries => entries.forEach(en => {
+  if (en.isIntersecting) links.querySelectorAll("a").forEach(a =>
+    a.classList.toggle("active", a.hash === "#" + en.target.id));
+}), { rootMargin: "-45% 0px -50% 0px" });
+document.querySelectorAll("section").forEach(s => spy.observe(s));
+
+// Typing effect in the search box
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const el = document.getElementById("typed"), text = el.textContent;
+  let i = 0;
+  (function type() {
+    el.textContent = text.slice(0, i);
+    if (i++ < text.length) setTimeout(type, 60);
+  })();
+}
+</script>
+</body>
+</html>
